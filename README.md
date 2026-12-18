@@ -4,6 +4,8 @@ Caja y finanzas para un kiosco de barrio: las empleadas cobran (lector de códig
 
 **Demo:** https://mostrador-kiosco.vercel.app — PIN de Sofi `1111`, Caro `2222`, dueño `0000`.
 
+**Repo:** https://github.com/operonhub/mostrador-kiosco
+
 Es una **demo**: todo vive en el navegador (localStorage) con datos de ejemplo. La IA de fotos y el CAE de ARCA están simulados. El plan para la versión real está en [PLAN.md](PLAN.md).
 
 ## Cómo correrlo
