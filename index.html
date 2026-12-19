@@ -377,7 +377,7 @@ td.r,th.r{text-align:right}
         <div class="keypad" id="keypad"></div>
       </div>
       <div class="login-foot">
-        <span>Demo · PIN de Norma <b>1111</b> · Lu <b>2222</b> · Dueño <b>0000</b> · <button id="reset">reiniciar datos</button></span>
+        <span>Demo · PIN de Norma <b>1111</b> · Lu <b>2222</b> · Ignacio <b>0000</b> · <button id="reset">reiniciar datos</button></span>
         <span id="login-operon"></span>
       </div>
     </div>
@@ -411,7 +411,7 @@ td.r,th.r{text-align:right}
    Todo vive en localStorage. En producción: Supabase con
    cola offline en IndexedDB.
    ========================================================= */
-const KEY='mostrador-almacen-v1';
+const KEY='mostrador-almacen-v2';
 const $=s=>document.querySelector(s);
 const fmt=n=>'$'+Math.round(n).toLocaleString('es-AR');
 const uid=()=>Math.random().toString(36).slice(2,10);
@@ -518,7 +518,7 @@ const lineTot=x=>Math.round(x.qty*x.price);
 function seed(){
   const r=mulberry32(20261219);const pickA=a=>a[Math.floor(r()*a.length)];const ri=(a,b)=>a+Math.floor(r()*(b-a+1));
   const products=seedProducts();
-  const users=[{id:'norma',name:'Norma',role:'empleada',pin:'1111',color:'#1d5b36',turno:'Turno mañana'},{id:'lu',name:'Lu',role:'empleada',pin:'2222',color:'#7a4b1f',turno:'Turno tarde'},{id:'dueno',name:'Dueño',role:'dueno',pin:'0000',color:'#171717',turno:'Ve todo'}];
+  const users=[{id:'norma',name:'Norma',role:'empleada',pin:'1111',color:'#1d5b36',turno:'Turno mañana'},{id:'lu',name:'Lu',role:'empleada',pin:'2222',color:'#7a4b1f',turno:'Turno tarde'},{id:'dueno',name:'Ignacio',role:'dueno',pin:'0000',color:'#171717',turno:'Dueño'}];
   const clients=CLIENTS.map((c,i)=>({id:'c'+i,name:c[0],phone:c[1],note:c[2]}));
   const sales=[],shifts=[],moves=[],purchases=[],fpays=[];
   const sellable=products.filter(p=>p.price>0),favs=sellable.filter(p=>p.fav);

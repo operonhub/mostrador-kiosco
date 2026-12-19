@@ -5,9 +5,9 @@ Demo de caja y finanzas (proyecto de Operon). La rama `main` es la versión gen�
 ## Estructura
 - **Todo está en `index.html`:** CSS en `<style>` y JS en `<script>`. No hay build ni npm.
 - Única dependencia externa: **jsPDF** por CDN (para el ticket PDF), más Google Fonts (Nunito).
-- Datos en `localStorage` con la clave `mostrador-almacen-v1`. Si cambiás la forma de los datos, subí la versión de la clave para que se regeneren los datos de ejemplo (`seed()`, determinístico con `mulberry32`).
+- Datos en `localStorage` con la clave `mostrador-almacen-v2`. Si cambiás la forma de los datos, subí la versión de la clave para que se regeneren los datos de ejemplo (`seed()`, determinístico con `mulberry32`).
 - Las vistas son funciones `renderX()`: Caja, Tickets, Fiado, Compras, Productos y Finanzas (`renderPanel`). Los modales se arman con `modal(html)`.
-- Roles: `empleada` (Norma PIN 1111, Lu PIN 2222) ve Caja, Tickets, Fiado y Compras. `dueno` (PIN 0000) ve todo.
+- Roles: `empleada` (Norma PIN 1111, Lu PIN 2222) ve Caja, Tickets, Fiado y Compras. `dueno` (Ignacio, PIN 0000) ve todo.
 - Venta por peso: productos con `unit:'kg'`, la cantidad se guarda en kg (`pesoModal`: por gramos o por plata).
 - Libreta de fiado: saldo = ventas en fiado no anuladas − pagos (`S.fpays`).
 - Fotos: `img/p/<EAN>.jpg` (Open Food Facts) e `img/s/<slug>.jpg` (Wikimedia Commons). Créditos en `img/CREDITOS.md`.
